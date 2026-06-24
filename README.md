@@ -89,7 +89,7 @@ BusinessMetrics:
 
 ```bash
 # 1. Clone
-git clone https://github.com/sujal23100/ghg-platform-2.git
+git clone https://github.com/sujalsao/ghg-platform-2.git
 cd ghg-emissions-platform
 
 # 2. Build & run (DB auto-seeded on first start)
@@ -112,7 +112,7 @@ open http://localhost:8000/api/docs
 # Prerequisites: Python 3.10+
 
 # 1. Clone & create virtualenv
-git clone https://github.com/sujal23100/ghg-platform-2.git
+git clone https://github.com/sujalsao/ghg-platform-2.git
 cd ghg-emissions-platform
 python3 -m venv venv
 source venv/bin/activate        # macOS/Linux
